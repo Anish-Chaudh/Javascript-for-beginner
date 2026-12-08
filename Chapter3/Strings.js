@@ -16,3 +16,12 @@ console.log(str2);
 
 str=str.trim();
 console.log(str);
+
+let str3 = "01234567"
+console.log(str3.slice(1,4));
+
+let res = str2.concat(str3);
+console.log(res);
+
+console.log(str3.replace("2","A"));
+
