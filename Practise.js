@@ -5,7 +5,7 @@ const product = {
     price: 270
 }
 const profile = {
-    userName; "Anish",
+    userName: "Anish",
     isFollow: false,
     followers: 1000,
     following: 500
