@@ -1,0 +1,13 @@
+.heading {
+    color: blue;
+    text-decoration: "line-through";
+    background-color : green;
+}
+body {
+    background-color: pink;
+    
+}
+button {
+    background-color: blue;
+    color : yellow;
+}
