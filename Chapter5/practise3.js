@@ -1,8 +1,8 @@
-// let marks = [34, 45, 87, 8, 23, 23, 89, 90, 98, 48, 92, 99, 45];
-// let A_Score = marks.filter((val) => {
-//     return val > 90;
-// });
-// console.log(A_Score);
+let marks = [34, 45, 87, 8, 23, 23, 89, 90, 98, 48, 92, 99, 45];
+let A_Score = marks.filter((val) => {
+    return val > 90;
+});
+console.log(A_Score);
 
 console.log("\n");
 let num = prompt("enter the value of num");
