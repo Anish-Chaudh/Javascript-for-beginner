@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link href="Currency_con.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Currency Converter</h2>
+      <form>
+        <div class="amount">
+          <label for="amount">Enter Amount</label>
+          <input id="amount" type="number" value="1" min="0" step="any" />
+        </div>
+        <div class="dropdown">
+          <div class="from">
+            <p>From</p>
+            <div class="select-container">
+              <img src="https://flagcdn.com/w80/us.png" alt="" />
+              <select name="from" aria-label="From currency"></select>
+            </div>
+          </div>
+          <button type="button" class="swap" aria-label="Swap currencies">
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+          </button>
+          <div class="to">
+            <p>To</p>
+            <div class="select-container">
+              <img src="https://flagcdn.com/w80/np.png" alt="" />
+              <select name="to" aria-label="To currency"></select>
+            </div>
+          </div>
+        </div>
+        <div class="msg" aria-live="polite">Loading...</div>
+        <button type="submit" class="convert">Get Exchange Rate</button>
+      </form>
+    </div>
+    <script src="Currency_con.js"></script>
+    <script src="App.js"></script>
+  </body>
+</html>
